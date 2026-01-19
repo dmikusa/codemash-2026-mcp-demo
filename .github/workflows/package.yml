@@ -58,7 +58,7 @@ jobs:
           username: ${{ github.repository_owner }}
           password: ${{ secrets.GITHUB_TOKEN }}
 
-      - uses: buildpacks/github-actions/setup-pack@v5.10.0
+      - uses: buildpacks/github-actions/setup-pack@v5.10.1
 
       - name: Build and publish container image
         run: ./scripts/package.sh
