@@ -28,13 +28,13 @@ jobs:
       - uses: actions/checkout@v6
 
       - name: Scan for all vulnerabilities
-        uses: aquasecurity/trivy-action@0.33.1
+        uses: aquasecurity/trivy-action@0.34.0
         with:
           scan-type: 'fs'
           scan-ref: '.'
 
       - name: Fail if there are high/critical vulnerabilities
-        uses: aquasecurity/trivy-action@0.33.1
+        uses: aquasecurity/trivy-action@0.34.0
         with:
           scan-type: 'fs'
           scan-ref: '.'
@@ -58,7 +58,7 @@ jobs:
           username: ${{ github.repository_owner }}
           password: ${{ secrets.GITHUB_TOKEN }}
 
-      - uses: buildpacks/github-actions/setup-pack@v5.10.0
+      - uses: buildpacks/github-actions/setup-pack@v5.11.0
 
       - name: Build and publish container image
         run: ./scripts/package.sh
@@ -82,7 +82,7 @@ jobs:
           password: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Scan container image
-        uses: aquasecurity/trivy-action@0.33.1
+        uses: aquasecurity/trivy-action@0.34.0
         with:
           image-ref: ${{ env.IMAGE_URI }}
           exit-code: '1'
