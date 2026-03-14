@@ -157,7 +157,7 @@ pydocket==0.16.3
     # via fastmcp
 pygments==2.19.2
     # via rich
-pyjwt==2.10.1
+pyjwt==2.12.0
     # via mcp
 pyperclip==1.11.0
     # via fastmcp
