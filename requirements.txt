@@ -56,7 +56,7 @@ exceptiongroup==1.3.1
     # via fastmcp
 fakeredis==2.33.0
     # via pydocket
-fastmcp==2.14.1
+fastmcp==3.2.0
     # via codemash-mcp (pyproject.toml)
 h11==0.16.0
     # via
