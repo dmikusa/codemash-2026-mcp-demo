@@ -167,7 +167,7 @@ python-dotenv==1.2.1
     #   pydantic-settings
 python-json-logger==4.0.0
     # via pydocket
-python-multipart==0.0.21
+python-multipart==0.0.26
     # via mcp
 pyyaml==6.0.3
     # via jsonschema-path
